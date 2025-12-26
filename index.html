@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick Quiz Adventure</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Hey! Quick Questions Before the Surprise 😎</h1>
+        <form id="quizForm">
+            <label for="name">What's your name?</label>
+            <input type="text" id="name" required>
+            
+            <label for="age">How old are you?</label>
+            <input type="number" id="age" min="1" required>
+            
+            <label for="subject">Favorite subject in school?</label>
+            <input type="text" id="subject" required>
+            
+            <label for="hobby">What's your favorite hobby?</label>
+            <input type="text" id="hobby" required>
+            
+            <button type="submit">Submit & See the Magic! ✨</button>
+        </form>
+        
+        <div id="message" class="hidden">
+            <h2 id="greeting"></h2>
+            <p class="flashy">Time to level up! 📚 Study hard on your <span id="favSubject"></span> and don't forget to pray Namaz for that extra focus and peace. 🕌 Keep grinding— you've got this! 💪</p>
+            <div class="confetti"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
