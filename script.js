@@ -2,9 +2,17 @@ document.getElementById('quizForm').addEventListener('submit', function(event) {
     event.preventDefault(); // Prevent page reload
     
     // Get user inputs
-    const name = document.getElementById('name').value;
+    const nameInput = document.getElementById('name');
+    const subjectInput = document.getElementById('subject');
+    nameInput.value = nameInput.value.trim();
+    subjectInput.value = subjectInput.value.trim();
+    const name = nameInput.value;
     const age = document.getElementById('age').value;
-    const subject = document.getElementById('subject').value;
+    const subject = subjectInput.value;
+    if (!name || !subject) {
+        document.getElementById('quizForm').reportValidity();
+        return;
+    }
     // We could use hobby too, but keeping it simple
     
     // Hide form, show message
